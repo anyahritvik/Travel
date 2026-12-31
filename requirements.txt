@@ -7,5 +7,4 @@ dj-database-url
 psycopg[binary]
 markdown-it-py[linkify]
 mdit-py-plugins
-psycopg[binary]
 python-dotenv
