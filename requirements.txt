@@ -1,0 +1,9 @@
+Django>=5.2,<7
+djangorestframework>=3.15.2
+requests
+gunicorn
+whitenoise
+dj-database-url
+psycopg[binary]
+markdown-it-py[linkify]
+mdit-py-plugins

@@ -1,0 +1,23 @@
+.nav { overflow-y: auto; min-height: 0; }
+.nav-btn { flex-shrink: 0; }
+.main { min-width: 0; }
+.extra-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 24px; }
+.wide { grid-column: 1 / -1; }
+.row { display: flex; align-items: center; gap: 8px; background: var(--bg2); border: 1px solid var(--border); border-radius: var(--rad); padding: 10px 14px; margin-bottom: 8px; overflow-wrap: anywhere; }
+.row > :first-child { flex: 1; min-width: 0; }
+.row label { display: flex; gap: 10px; align-items: center; cursor: pointer; }
+.row.done span { text-decoration: line-through; color: var(--muted); }
+.row small { color: var(--muted); margin-left: 6px; }
+#sec-packing h3, #sec-todo h3, #sec-gadget h3, #sec-medicine h3 { font-size: 14px; margin: 18px 0 8px; }
+.btn-ghost.small { padding: 4px 10px; font-size: 12px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.markdown { line-height: 1.7; overflow-wrap: anywhere; }
+.markdown :is(h1, h2, h3, h4, p, ul, ol, pre, table, blockquote) { margin: 0 0 12px; }
+.markdown :is(ul, ol) { padding-left: 24px; }
+.markdown .task-list-item { list-style: none; }
+.markdown table { display: block; overflow-x: auto; border-collapse: collapse; }
+.markdown :is(th, td) { border: 1px solid var(--border2); padding: 6px 12px; }
+.markdown pre { background: var(--bg4); padding: 12px; border-radius: 8px; overflow-x: auto; }
+.markdown code { background: var(--bg4); font-family: monospace; }
+.markdown blockquote { border-left: 3px solid var(--accent3); padding-left: 12px; color: var(--muted); }
+.markdown img { max-width: 100%; }

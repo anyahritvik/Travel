@@ -1,0 +1,1 @@
+{"deploy":{"startCommand":"python manage.py migrate && python manage.py collectstatic --noinput && (python manage.py createsuperuser --noinput --email admin@example.com || true) && gunicorn wanderlog.wsgi --bind 0.0.0.0:$PORT","restartPolicyType":"ON_FAILURE"}}
