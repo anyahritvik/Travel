@@ -88,8 +88,8 @@ WSGI_APPLICATION = 'wanderlog.wsgi.application'
 #    default=f'sqlite:///{BASE_DIR / "db.sqlite3"}', conn_max_age=600, conn_health_checks=True)}
 
 # PostgreSQL. DATABASE_URL wins; the local fallback applies only when DEBUG is on.
-DATABASES = {'default': dj_database_url.config(
-    default=f'sqlite:///{BASE_DIR / "db.sqlite3"}',
+DATABASES = {'default': dj_database_url.parse(
+    os.environ['DATABASE_URL'],
     conn_max_age=600,
     conn_health_checks=True,
 )}
